@@ -4,7 +4,7 @@ A step-by-step runbook for reproducing this migration. Each step has:
 - **Why:** what the step does and why it's needed
 - **✅ Validate:** how to prove it worked before moving on
 
-**Time:** about 4–5 hours (roughly half of it waiting) · **Cost:** about $1/hour while running · **Level:** Intermediate
+**Time:** about 4–5 hours (roughly half of it waiting) · **Cost:** about $1/hour while running · 
 
 > **Naming:** replace `<name>` with your own short lowercase name everywhere (the original run used `anwar`).
 
