@@ -1,4 +1,5 @@
-# Lab Guide: AWS EC2 → Azure VM with Azure Migrate
+#  AWS EC2 → Azure VM with Azure Migrate
+Full video walthrough: https://www.linkedin.com/posts/anwrahmd_azure-aws-cloudmigration-ugcPost-7540910167736090625-EeJO/
 
 A step-by-step runbook for reproducing this migration. Each step has:
 - **Why:** what the step does and why it's needed
